@@ -1,0 +1,8 @@
+/config.json
+/debug.log
+/last_blocked_fg.txt
+/shortcuts/
+*.lnk
+/.venv/
+__pycache__/
+*.py[cod]
